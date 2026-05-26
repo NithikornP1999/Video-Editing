@@ -15,3 +15,10 @@ export type { ResolvedCredential } from "./resolver.js";
 
 export { AuthClient } from "./client.js";
 export type { UserInfo } from "./client.js";
+
+export {
+  refreshTokens,
+  requireOAuthConfigured,
+  revokeTokens,
+  startAuthorizationCodeFlow,
+} from "./oauth.js";
